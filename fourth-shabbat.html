@@ -112,22 +112,47 @@
       margin: 0 0 28px;
     }
 
-    .watch {
+    .audio-section {
+      max-width: 650px;
+      margin: 30px auto;
+      padding: 22px;
+      background: var(--cream);
+      border: 1px solid #e5dcc8;
+      border-radius: 6px;
+    }
+
+    .audio-section p {
+      color: var(--green);
+      font-weight: bold;
+      margin: 0 0 15px;
+    }
+
+    audio {
+      display: block;
+      width: 100%;
+      margin: 0 auto;
+    }
+
+    .download-link {
       display: inline-block;
       background: var(--green);
       color: var(--white);
-      padding: 13px 28px;
-      margin: 15px 0 22px;
+      padding: 12px 24px;
+      margin: 20px 0 5px;
       border-radius: 4px;
       font-family: Arial, sans-serif;
       font-weight: bold;
-      letter-spacing: 0.1em;
-      font-size: 1rem;
+      text-decoration: none;
+      letter-spacing: 0.04em;
+    }
+
+    .download-link:hover {
+      background: var(--green-light);
     }
 
     .notice {
       max-width: 650px;
-      margin: 0 auto;
+      margin: 18px auto;
       color: var(--muted);
       font-size: 1.05rem;
     }
@@ -178,15 +203,29 @@
         December 2026 · FREE Shabbat Teaching Series
       </div>
 
-      <h2>FOURTH FREE SHABBAT TEACHING</h2>
+      <h2>RESTORING THE OLD WAYS — WALKING FORWARD IN THE WAY OF YHVH</h2>
 
       <p class="date">Friday, 25 December 2026</p>
       <p class="time">Available from 20h00 CAT</p>
 
-      <div class="watch">WATCH THIS SPACE!</div>
+      <div class="audio-section">
+        <p>LISTEN TO THE SHABBAT TEACHING</p>
+
+        <audio controls preload="metadata">
+          <source src="fourth-shabbat-message.mp3" type="audio/mpeg">
+          Your browser does not support the audio player.
+          Please use the download link below.
+        </audio>
+
+        <a class="download-link"
+           href="fourth-shabbat-message.mp3"
+           download>
+          DOWNLOAD THE RECORDING
+        </a>
+      </div>
 
       <p class="notice">
-        This is the fourth of four FREE Shabbat teachings
+        This is the fourth and final FREE Shabbat teaching
         presented during December 2026.
       </p>
 
@@ -197,9 +236,9 @@
       </p>
 
       <p class="notice">
-        The recording will be published here and will
-        become available from 20h00 CAT on the scheduled
-        Shabbat evening.
+        May this teaching encourage us to move forward
+        with renewed commitment, obedience, and faithfulness
+        to YHVH.
       </p>
 
       <a class="back-link" href="index.html">
